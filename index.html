@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080f1c">
+  <title>SENTINEL AI | Command Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">S</div>
+      <div>
+        <h2>SENTINEL <span>AI</span></h2>
+        <small>SECURITY OPERATIONS PLATFORM</small>
+      </div>
+    </div>
+    <div class="top-status">
+      <span class="status-dot"></span>
+      DEMO SYSTEM
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">COMMAND CENTER / OVERVIEW</p>
+        <h1>Operations Dashboard</h1>
+        <p class="muted">Monitor simulated security operations.</p>
+      </div>
+      <div class="clock" id="clock">--:--:--</div>
+    </section>
+
+    <div class="notice">
+      DEMONSTRATION MODE — All incidents, identities and camera
+      feeds are simulated. No real-world identification is performed.
+    </div>
+
+    <section class="stats">
+      <article class="stat-card">
+        <span>Camera Sources</span>
+        <strong id="cameraCount">04</strong>
+        <small>Simulated sources</small>
+      </article>
+      <article class="stat-card">
+        <span>Active Incidents</span>
+        <strong id="incidentCount">03</strong>
+        <small>Demo records</small>
+      </article>
+      <article class="stat-card">
+        <span>Review Queue</span>
+        <strong id="reviewCount">02</strong>
+        <small>Awaiting review</small>
+      </article>
+      <article class="stat-card">
+        <span>System Status</span>
+        <strong class="online">ONLINE</strong>
+        <small>Local demo interface</small>
+      </article>
+    </section>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <button class="nav-btn active" data-page="overview">Overview</button>
+      <button class="nav-btn" data-page="cameras">Cameras</button>
+      <button class="nav-btn" data-page="incidents">Incidents</button>
+      <button class="nav-btn" data-page="records">Records</button>
+      <button class="nav-btn" data-page="evidence">Evidence</button>
+      <button class="nav-btn" data-page="audit">Audit Logs</button>
+    </nav>
+
+    <section id="pageContent" aria-live="polite"></section>
+
+    <footer>
+      SENTINEL AI Prototype v1.0 · Built for responsible security operations
+      <p>Human review required for every reported incident.</p>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
