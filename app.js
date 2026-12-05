@@ -1,4 +1,4 @@
-const cameras = [
+
   {id:"CAM_01", name:"North Gate", online:true},
   {id:"CAM_02", name:"Main Entrance", online:true},
   {id:"CAM_03", name:"Parking Area", online:false},
